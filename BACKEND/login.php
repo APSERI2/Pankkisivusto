@@ -30,7 +30,7 @@
                     <label for="password">Salasana</label>
                     <input type="password" name="password" required>
                     <input class="submit-btn" type="submit" name="login" value="Kirjaudu sisään">
-                    <a href="signup.html" class="signup-link">Ei tiliä? Liity asiakkaaksi!</a>
+                    <a href="signup.php" class="signup-link">Ei tiliä? Liity asiakkaaksi!</a>
                 </form>
             </div>
         </div>

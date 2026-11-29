@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pankkisivusto</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="../FRONTEND/styles.css">
 </head>
 <body>
 
@@ -24,14 +24,14 @@
     <div class="kirjautuminen">
         <div class="ulkoboxi">
             <div class="sisaboxi-signup">
-                <form action="../BACKEND/login.php" method="post">
+                <form action="signup.php" method="post">
                     <label for="etunimi">Etunimi</label>
                     <input type="text" name="etunimi" required>
                     <label for="sukunimi">Sukunimi</label>
                     <input type="text" name="sukunimi" required>
                     <label for="hetu">Henkilötunnus</label>
                     <input type="text" name="hetu" required>
-                    <input class="submit-btn" type="submit" value="Liity asiakkaaksi">
+                    <input class="submit-btn" type="submit" name="signup" value="Liity asiakkaaksi">
                 </form>
             </div>
         </div>
@@ -41,3 +41,11 @@
 <script src="script.js"></script>
 </body>
 </html>
+
+<?php
+
+    if(isset($_POST["signup"])) {
+
+    }
+
+?>
