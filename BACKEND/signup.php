@@ -15,9 +15,9 @@
             <img src="../KUVAT/pngaaa.com-204517.png" alt="Logo">
         </div>
         <div class="linkit">
-            <a href="etusivu.html">Kotisivu</a>
-            <a href="login.html">Kirjaudu sisään</a>
-            <a href="signup.html">Asiakkaaksi</a>
+            <a href="../FRONTEND/etusivu.html">Kotisivu</a>
+            <a href="login.php">Kirjaudu sisään</a>
+            <a href="signup.php">Asiakkaaksi</a>
         </div>
     </div>
 

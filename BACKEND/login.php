@@ -1,18 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pankkisivusto</title>
+    <link rel="stylesheet" href="../FRONTEND/styles.css">
+</head>
+<body>
+
+<div class="container"></div>
+    <div class="header">
+   
+        <div class="logo">
+            <img src="../KUVAT/pngaaa.com-204517.png" alt="Logo">
+        </div>
+        <div class="linkit">
+            <a href="../FRONTEND/etusivu.html">Kotisivu</a>
+            <a href="login.php">Kirjaudu sisään</a>
+            <a href="signup.php">Asiakkaaksi</a>
+        </div>
+    </div>
+
+    <div class="kirjautuminen">
+        <div class="ulkoboxi">
+            <div class="sisaboxi">
+                <form action="../BACKEND/login.php" method="post">
+                    <label for="username">Käyttäjätunnus</label>
+                    <input type="text" name="username" required>
+                    <label for="password">Salasana</label>
+                    <input type="password" name="password" required>
+                    <input class="submit-btn" type="submit" name="login" value="Kirjaudu sisään">
+                    <a href="signup.html" class="signup-link">Ei tiliä? Liity asiakkaaksi!</a>
+                </form>
+            </div>
+        </div>
+    </div>
+
+</div>
+<script src="script.js"></script>
+</body>
+</html>
+
 <?php
 
-    include('database.php');
+    if(isset($_POST["login"])) {
+        include('database.php');
 
-    $username = $_POST["username"];
-    $password = $_POST["password"];
+        $username = $_POST["username"];
+        $password = $_POST["password"];
 
 
-    $query = "SELECT * FROM asiakkaat WHERE kayttajatunnus = '285912759'";
-    $result = mysqli_query($conn, $query);
+        $query = "SELECT * FROM asiakkaat WHERE kayttajatunnus = '$username'";
+        $result = mysqli_query($conn, $query);
 
-    if(mysqli_num_rows($result) > 0) {
-        $row = mysqli_fetch_assoc($result);
-        echo $row['salasana'];
+        if(mysqli_num_rows($result) > 0) {
+            $row = mysqli_fetch_assoc($result);
+            $query_password = $row['salasana'];
+            if(password_verify($password, $query_password)) {
+                session_start();
+                $_SESSION["kayttajatunnus"] = $row['kayttajatunnus'];
+                $_SESSION["etunimi"] = $row['etunimi'];
+                $_SESSION['sukunimi'] = $row['sukunimi'];
+                $_SESSION["salasana"] = $row['salasana'];
+                $_SESSION["saldo"] = $row['saldo'];
+                header("Location: account_page.php");
+            }
+
+            else {
+                echo'Väärä salasana';
+            }
+        }
     }
+
+    
+
 
 
 ?>
