@@ -15,7 +15,7 @@
             <img src="../KUVAT/pngaaa.com-204517.png" alt="Logo">
         </div>
         <div class="linkit">
-            <a href="../FRONTEND/etusivu.html">Kotisivu</a>
+            <a href="etusivu.php">Kotisivu</a>
             <a href="login.php">Kirjaudu sisään</a>
             <a href="signup.php">Asiakkaaksi</a>
         </div>
@@ -43,6 +43,10 @@
 </html>
 
 <?php
+session_start();
+ if(isset($_SESSION["kayttajatunnus"])) {
+    header('Location: account_page.php');
+ }
 
     if(isset($_POST["signup"])) {
 

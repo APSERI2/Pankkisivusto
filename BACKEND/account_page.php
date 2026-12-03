@@ -19,7 +19,8 @@
             <img src="../KUVAT/pngaaa.com-204517.png" alt="Logo">
         </div>
         <div class="linkit">
-            <a href="../FRONTEND/etusivu.html">Kotisivu</a>
+            <a href="etusivu.php">Kotisivu</a>
+            <a class="form-a"><form action="logout.php"><input type="submit" name="logout_button" value="Kirjaudu ulos"></form></a>
         </div>
     </div>
 

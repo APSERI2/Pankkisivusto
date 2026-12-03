@@ -15,7 +15,7 @@
             <img src="../KUVAT/pngaaa.com-204517.png" alt="Logo">
         </div>
         <div class="linkit">
-            <a href="../FRONTEND/etusivu.html">Kotisivu</a>
+            <a href="etusivu.php">Kotisivu</a>
             <a href="login.php">Kirjaudu sisään</a>
             <a href="signup.php">Asiakkaaksi</a>
         </div>
@@ -24,7 +24,7 @@
     <div class="kirjautuminen">
         <div class="ulkoboxi">
             <div class="sisaboxi">
-                <form action="../BACKEND/login.php" method="post">
+                <form action="login.php" method="post">
                     <div class="wrong_password" id="wrong_password">
                     <p>Väärä käyttäjätunnus tai salasana</p>
                 </div>
@@ -45,6 +45,15 @@
 </html>
 
 <?php
+function wrongPassword() {
+    echo"<script> document.getElementById('wrong_password').style.display = 'flex' </script>";
+}
+
+
+ session_start();
+ if(isset($_SESSION["kayttajatunnus"])) {
+    header('Location: account_page.php');
+ }
     if(isset($_POST["login"])) {
         include('database.php');
         $username = $_POST["username"];
@@ -59,7 +68,6 @@
             $query_password = $row['salasana'];
 
             if(password_verify($password, $query_password)) {
-                session_start();
                 $_SESSION["kayttajatunnus"] = $row['kayttajatunnus'];
                 $_SESSION["etunimi"] = $row['etunimi'];
                 $_SESSION['sukunimi'] = $row['sukunimi'];
@@ -68,11 +76,19 @@
                 header("Location: account_page.php");
             }
 
+            else {
+            wrongPassword();
+        }
+
     }
 
+
             else {
-            echo"<script> document.getElementById('wrong_password').style.display = 'flex' </script>";
+            wrongPassword();
         }
+
+        
+
 }
 
     

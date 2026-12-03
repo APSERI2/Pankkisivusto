@@ -1,10 +1,14 @@
+<?php
+session_start();
+?>
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pankkisivusto</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="../FRONTEND/styles.css">
 </head>
 <body>
 
@@ -15,9 +19,9 @@
             <img src="../KUVAT/pngaaa.com-204517.png" alt="Logo">
         </div>
         <div class="linkit">
-            <a href="etusivu.html">Kotisivu</a>
-            <a href="../BACKEND/login.php">Kirjaudu sisään</a>
-            <a href="../BACKEND/signup.php">Asiakkaaksi</a>
+            <a href="etusivu.php">Kotisivu</a>
+            <a href="login.php">Kirjaudu sisään</a>
+            <a href="signup.php">Asiakkaaksi</a>
         </div>
     </div>
 
