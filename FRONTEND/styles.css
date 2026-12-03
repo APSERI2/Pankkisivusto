@@ -98,6 +98,8 @@ form {
     gap: 10px;
     height: 100%;
     width: 100%;
+    margin-top: 0;
+    margin-bottom: 5%;
 }
 
 input {
@@ -142,7 +144,49 @@ input:focus {
     text-decoration: underline;
 }
 
+.wrong_password {
+    display: none;
+    width: 70%;
+    margin-bottom: 5%;
+    justify-content: center;
+    align-items: center;
+    background-color: white;
+    border: 2px solid black;
+    border-radius: 50px;
+    color: red;
+    font-family: system-ui;
+    font-weight: 500;
+}
 
+.wrong_password p {
+    font-size: 100%;
+}
+
+.saldo-boxi {
+    display: flex;
+    flex-direction: column;
+    height: 40%;
+    width: 100%;
+    margin-bottom: 85%;
+}
+
+.saldo-tiedot {
+    color: white;
+    font-family: system-ui;
+    font-size: 25px;
+    width: 100%;
+    gap: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+h2 {
+    color: white;
+    font-family: system-ui;
+    margin-bottom: 0;
+    font-size: xx-large;
+}
 
 
 

@@ -25,6 +25,9 @@
         <div class="ulkoboxi">
             <div class="sisaboxi">
                 <form action="../BACKEND/login.php" method="post">
+                    <div class="wrong_password" id="wrong_password">
+                    <p>Väärä käyttäjätunnus tai salasana</p>
+                </div>
                     <label for="username">Käyttäjätunnus</label>
                     <input type="text" name="username" required>
                     <label for="password">Salasana</label>
@@ -42,10 +45,8 @@
 </html>
 
 <?php
-
     if(isset($_POST["login"])) {
         include('database.php');
-
         $username = $_POST["username"];
         $password = $_POST["password"];
 
@@ -53,9 +54,10 @@
         $query = "SELECT * FROM asiakkaat WHERE kayttajatunnus = '$username'";
         $result = mysqli_query($conn, $query);
 
-        if(mysqli_num_rows($result) > 0) {
+        if(mysqli_num_rows($result) > 0) {     
             $row = mysqli_fetch_assoc($result);
             $query_password = $row['salasana'];
+
             if(password_verify($password, $query_password)) {
                 session_start();
                 $_SESSION["kayttajatunnus"] = $row['kayttajatunnus'];
@@ -66,11 +68,12 @@
                 header("Location: account_page.php");
             }
 
-            else {
-                echo'Väärä salasana';
-            }
-        }
     }
+
+            else {
+            echo"<script> document.getElementById('wrong_password').style.display = 'flex' </script>";
+        }
+}
 
     
 

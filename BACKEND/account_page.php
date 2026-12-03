@@ -26,10 +26,12 @@
     <div class="kirjautuminen">
         <div class="ulkoboxi">
             <div class="sisaboxi-account">
-                <h2>Hei, <?php echo $_SESSION["etunimi"]. " ". $_SESSION["sukunimi"]; ?>!</h2>
                 <div class="saldo-boxi">
+                    <h2>Hei, <?php echo $_SESSION["etunimi"]. " ". $_SESSION["sukunimi"]; ?>!</h2>
+                    <div class="saldo-tiedot">
                     <label>Saldo:</label>
                     <p id="saldo"><?php echo $_SESSION["saldo"]; ?>€</p>
+                    </div>
                 </div>
             </div>
         </div>
