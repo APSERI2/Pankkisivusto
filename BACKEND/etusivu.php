@@ -25,9 +25,9 @@ session_start();
         </div>
     </div>
     <div class="linkit-ham" id="linkit-ham">
-            <a href="etusivu.php">Kotisivu</a>
-            <a href="login.php">Kirjaudu sisään</a>
-            <a href="signup.php">Asiakkaaksi</a>
+        <a href="etusivu.php">Kotisivu</a>
+        <a href="login.php">Kirjaudu sisään</a>
+        <a href="signup.php">Asiakkaaksi</a>
     </div>
     <h1>Pankkisivusto</h1>
 </div>
