@@ -24,8 +24,13 @@ session_start();
             <a href="signup.php">Asiakkaaksi</a>
         </div>
     </div>
+    <div class="linkit-ham" id="linkit-ham">
+            <a href="etusivu.php">Kotisivu</a>
+            <a href="login.php">Kirjaudu sisään</a>
+            <a href="signup.php">Asiakkaaksi</a>
+    </div>
     <h1>Pankkisivusto</h1>
 </div>
-<script src="script.js"></script>
+<script src="../FRONTEND/script.js"></script>
 </body>
 </html>
