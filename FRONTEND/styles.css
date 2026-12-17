@@ -75,6 +75,13 @@ h1 {
     align-items: center;
 }
 
+.account_container {
+    display: flex;
+    height: 90%;
+
+    align-items: center;
+}
+
 .ulkoboxi {
     display: flex;
     justify-content: center;
@@ -84,6 +91,80 @@ h1 {
     height: 75%;
     width: 30%;
     border-radius: 50px;
+}
+
+.ulkoboxi_account {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 3%;
+    background-color: green;
+    border: 2px solid black;
+    height: 85%;
+    width: 30%;
+    border-radius: 50px;
+}
+
+.content_container {
+    display: flex;
+    border: 2px solid black;
+    margin-left: auto;
+    margin-right: 3%;
+    border-radius: 50px;
+    height: 85%;
+    width: 60%;
+}
+
+.content_navbar {
+    display: flex;
+    flex-direction: column;
+    border-top-left-radius: 47px;
+    border-bottom-left-radius: 47px;
+    border-right: 2px solid black;
+    height: 100%;
+    width: 25%;
+    background-color: green;
+}
+
+.tapahtumat {
+    margin-top: 30%;
+    height: 10%;
+    width: 100%;
+    border: none;
+    border-radius: 0;
+    background: none;
+    font-family: system-ui;
+    font-size: x-large;
+    color: white;
+}
+
+.viestit,
+.asiakaspalvelu,
+.profiili,
+.asetukset,
+.talous,
+.lainat,
+.tilit {
+    height: 10%;
+    width: 100%;
+    border: none;
+    border-radius: 0;
+    background: none;
+    font-family: system-ui;
+    font-size: x-large;
+    color: white;
+}
+
+.viestit:hover,
+.asiakaspalvelu:hover,
+.profiili:hover,
+.asetukset:hover,
+.talous:hover,
+.lainat:hover,
+.tilit:hover,
+.tapahtumat:hover {
+    background-color: white;
+    color: green;
 }
 
 .sisaboxi {
