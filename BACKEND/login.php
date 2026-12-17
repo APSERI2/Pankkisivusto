@@ -20,7 +20,7 @@
             <a href="signup.php">Asiakkaaksi</a>
         </div>
     </div>
-    <div class="linkit-ham" id="linkit-ham">
+                <div class="linkit-ham" id="linkit-ham">
         <a href="etusivu.php">Kotisivu</a>
         <a href="login.php">Kirjaudu sisään</a>
         <a href="signup.php">Asiakkaaksi</a>

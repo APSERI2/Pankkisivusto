@@ -18,10 +18,15 @@
         <div class="logo">
             <img src="../KUVAT/pngaaa.com-204517.png" alt="Logo">
         </div>
+        <button id="ham-button" class="ham-button">☰</button>
         <div class="linkit">
             <a href="etusivu.php">Kotisivu</a>
             <a class="form-a"><form action="logout.php"><input type="submit" name="logout_button" value="Kirjaudu ulos"></form></a>
         </div>
+    </div>
+      <div class="linkit-ham" id="linkit-ham">
+        <a href="etusivu.php">Kotisivu</a>
+        <a class="form-a"><form action="logout.php"><input type="submit" name="logout_button" value="Kirjaudu ulos"></form></a>
     </div>
 
     <div class="kirjautuminen">
@@ -39,7 +44,7 @@
     </div>
 
 </div>
-<script src="script.js"></script>
+<script src="../FRONTEND/script.js"></script>
 </body>
 </html>
 
