@@ -1,17 +1,17 @@
-let isMenuActive = false;
+// HamburgerMenu function & listener
 
-function hamburgerMenuPress() {
-    if(isMenuActive) {
-        document.getElementById('linkit-ham').style.display = 'none';
-        isMenuActive = false;
+let isHamMenuActive = false;
+
+function hamburgerMenu() {
+    if (isHamMenuActive) {
+        document.getElementById('mobile_navbar_links').style.display = 'none';
+        isHamMenuActive = false;
     }
 
     else {
-        document.getElementById('linkit-ham').style.display = 'flex';
-        isMenuActive = true;
+        document.getElementById('mobile_navbar_links').style.display = 'flex';
+        isHamMenuActive = true;
     }
 }
 
-
-document.getElementById('ham-button').addEventListener('click', hamburgerMenuPress);
-
+document.getElementById('hamburger_menu_button').addEventListener('click', hamburgerMenu);

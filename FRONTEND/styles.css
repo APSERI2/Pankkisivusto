@@ -1,353 +1,167 @@
-body {
+html, body {
     margin: 0;
-    height: 100vh;
-    width: 100vw;
-    text-align: center;
+    height: 100%;
+    width: 100%;
+    overflow-x: hidden;
 }
 
-/* Tietokoneen näyttö */
-
-.header {
+header {
     display: flex;
-    position: sticky;
-    top: 0;
-    align-items: center;
     background-color: green;
-    height: 7%;
+    height: 10%;
     width: 100%;
 }
 
-.linkit {
+.navbar_logo {
     display: flex;
-    height: 100%;
-    width: 50%;
-    margin-left: auto;
-    margin-right: 2%;
-    gap: 7%;
-    justify-content: flex-end;
+    justify-content: flex-start;
     align-items: center;
-}
-
-.linkit-ham {
-    display: none;
-}
-
-.ham-button {
-    display: none;
-}
-
-.linkit a  {
-    color: white;
-    text-decoration: none;
-    font-family: system-ui;;
-    font-size: 25px;
-    height: 100%;
-}
-
-.linkit a:hover {
-    text-decoration: underline;
-}
-
-.logo {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    height: 100%;
-    margin-left: 1%;
-    width: 5%;
-}
-
-.logo img {
-    height: 80%;
-}
-
-h1 {
-    color: green;
-    font-family: system-ui;
-    font-size: 300%;
-    margin-top: 5%;
-}
-
-.kirjautuminen {
-    display: flex;
-    height: 90%;
-    justify-content: center;
-    align-items: center;
-}
-
-.account_container {
-    display: flex;
-    height: 90%;
-
-    align-items: center;
-}
-
-.ulkoboxi {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    background-color: green;
-    border: 2px solid black;
-    height: 75%;
-    width: 30%;
-    border-radius: 50px;
-}
-
-.ulkoboxi_account {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    margin-left: 3%;
-    background-color: green;
-    border: 2px solid black;
-    height: 85%;
-    width: 30%;
-    border-radius: 50px;
-}
-
-.content_container {
-    display: flex;
-    border: 2px solid black;
-    margin-left: auto;
-    margin-right: 3%;
-    border-radius: 50px;
-    height: 85%;
-    width: 60%;
-}
-
-.content_navbar {
-    display: flex;
-    flex-direction: column;
-    border-top-left-radius: 47px;
-    border-bottom-left-radius: 47px;
-    border-right: 2px solid black;
     height: 100%;
     width: 25%;
-    background-color: green;
+    margin-left: 1%;
 }
 
-.tapahtumat {
-    margin-top: 30%;
-    height: 10%;
-    width: 100%;
-    border: none;
-    border-radius: 0;
-    background: none;
-    font-family: system-ui;
-    font-size: x-large;
-    color: white;
+.navbar_logo img {
+    height: 85%;
 }
 
-.viestit,
-.asiakaspalvelu,
-.profiili,
-.asetukset,
-.talous,
-.lainat,
-.tilit {
-    height: 10%;
-    width: 100%;
-    border: none;
-    border-radius: 0;
-    background: none;
-    font-family: system-ui;
-    font-size: x-large;
-    color: white;
-}
-
-.viestit:hover,
-.asiakaspalvelu:hover,
-.profiili:hover,
-.asetukset:hover,
-.talous:hover,
-.lainat:hover,
-.tilit:hover,
-.tapahtumat:hover {
-    background-color: white;
-    color: green;
-}
-
-.sisaboxi {
+.navbar_links {
     display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    height: 100%;
-    width: 100%;
-}
-
-.sisaboxi-signup {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    height: 100%;
-    width: 100%;
-}
-
-form {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-    gap: 10px;
-    height: 100%;
-    width: 100%;
-    margin-top: 0;
-    margin-bottom: 5%;
-}
-
-input {
-    width: 50%;
-    height: 5%;
-    font-size: 100%;
-}
-
-label {
-    color: white;
-    font-family: system-ui;
-    font-size: 25px;
-    text-align: left;
-    width: 50%;
-    
-}
-
-input:focus {
-    outline: none;
-}
-
-.submit-btn {
-    width: 40%;
-    height: 10%;
-    border-radius: 20px;
-    border: 1px solid black;
-    background-color: white;
-    color: green;
-    font-family: system-ui;
-    font-size: 100%;
-    font-weight: 500;
-}
-
-.signup-link {
-    font-family: system-ui;
-    height: 5%;
-    width: 50%;
-    text-decoration: none;
-}
-
-.signup-link:hover {
-    text-decoration: underline;
-}
-
-.wrong_password {
-    display: none;
-    width: 70%;
-    margin-bottom: 5%;
-    justify-content: center;
-    align-items: center;
-    background-color: white;
-    border: 2px solid black;
-    border-radius: 50px;
-    color: red;
-    font-family: system-ui;
-    font-weight: 500;
-}
-
-.wrong_password p {
-    font-size: 100%;
-}
-
-.saldo-boxi {
-    display: flex;
-    flex-direction: column;
-    height: 40%;
-    width: 100%;
-    margin-bottom: 85%;
-}
-
-.saldo-tiedot {
-    color: white;
-    font-family: system-ui;
-    font-size: 25px;
-    width: 100%;
-    gap: 40%;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-h2 {
-    color: white;
-    font-family: system-ui;
-    margin-bottom: 0;
-    font-size: xx-large;
-}
-
-.linkit form {
-    height: 100%;
-    width: 100%;
-}
-
-.linkit form input {
-    height: 90%;
-    width: 100%;
-    border: 2px solid white;
-    border-radius: 50px;
-    background: none;
-    color: white;
-}
-
-/* Puhelimen näyttö */
-
-
-@media screen and (max-width: 450px) {
-
-  .linkit {
-    display: none;
-  }
-
-  h1 {
-      font-size: 300%;
-  }
-
-  .logo {
-    margin-left: 8%;
-  }
-
-  .ham-button {
-    display: block;
-    margin-left: 75%;
-    color: white;
-    background: none;
-    border: none;
-    font-size: xx-large;
-  }
-
-  .linkit-ham {
-    position: fixed;
-    display: none;
-    flex-direction: column;
-    border-top: 1px solid white;
-    border-bottom: 2px solid black;
-    background-color: green;
-    width: 100%;
-    height: 25%;
     justify-content: center;
     align-items: center;
     gap: 10%;
-  }
+    height: 100%;
+    width: 25%;
+    margin-left: auto;
+}
 
-  .linkit-ham a {
+.navbar_links a,
+.mobile_navbar_links a {
     color: white;
     text-decoration: none;
+    font-family: system-ui;
+    font-size: 100%;
+}
+
+.navbar_links a:hover {
+    text-decoration: underline;
+}
+
+.hamburger_menu_button {
+    display: none;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    background: none;
+    border: none;
+    color: white;
+    font-size: 300%;
+    margin-left: auto;
+    margin-right: 2%;
+}
+
+.mobile_navbar_links {
+    display: none;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    background-color: green;
+    gap: 20%;
+    height: 20%;
+    width: 100%;
+    font-size: 150%;
+}
+
+h1 {
+    width: 100%;
+    text-align: center;
+    font-size: 400%;
+    font-family: system-ui;
+    color: green;
+}
+
+.frontpage_content_screen {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20%;
+    width: 100%;
+    height: 200%;
+}
+
+.frontpage_screen_4,
+.frontpage_screen_3,
+.frontpage_screen_2,
+.frontpage_screen_1 {
+    display: flex;
+    align-items: center;
+    height: 25%;
+    width: 100%;
+    border-bottom: 1px solid black;
+}
+
+.frontpage_screen_4,
+.frontpage_screen_2 {
+    background-color: green;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+
+
+.frontpage_money_icon {
+    margin-left: 2%;
+    height: 80%;
+}
+
+.frontpage_customersupport_icon {
+    margin-right: 2%;
+    height: 80%;
+}
+
+.frontpage_text_screen_2,
+.frontpage_text_screen_1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+    width: 50%;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+h3,
+h2 {
+    color: green;
     font-family: system-ui;
     font-size: xx-large;
 }
 
-.ulkoboxi {
-    height: 55%;
-    width: 90%;
+h3 {
+    color: white;
+    font-family: system-ui;
+    font-size: xx-large;
 }
 
+p {
+    color: black;
+    font-family: system-ui;
+    font-size: x-large;
+    text-align: center;
+    margin: 0;
 }
 
+/* Mobile screen exceptions */
+
+@media only screen and (max-width: 600px) {
+    .navbar_links {
+        display: none;
+    }
+
+    .hamburger_menu_button {
+        display: flex;
+    }
+
+    h1 {
+        font-size: 300%;
+    }
+}
